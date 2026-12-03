@@ -289,7 +289,7 @@ function bindEvents() {
 }
 
 function init() {
-  els.subtitle.textContent = "71 papers organized by two-level sketch taxonomy";
+  els.subtitle.textContent = "96 papers organized by two-level sketch taxonomy";
   els.minYear.value = state.minYear;
   els.maxYear.value = state.maxYear;
   buildTaxonomy();
